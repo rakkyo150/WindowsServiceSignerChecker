@@ -1,5 +1,8 @@
 # Windows Service Signer Checker
 
+> [!WARNING]
+> ほぼAIで生成されています。変な処理はしてなさそうですが、実際の使用前にコードを確認し、必要に応じて修正してください。
+
 Windows サービスの実行ファイルパスを解析し、Authenticode 署名者ごとにサービス一覧を表示する PowerShell スクリプトです。必要に応じて CSV 出力もできます。
 
 ## ファイル構成
